@@ -34,4 +34,4 @@
 
 ## **💖 Developed with passion**
 
-By Viswa V B.E Cse
+By Viswa V B.E CSE
